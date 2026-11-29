@@ -1,127 +1,95 @@
- <!-- README.md -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Naveen%20Kumar&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Python%20%7C%20AI&descAlignY=58&descSize=18" width="100%"/>
+# Naveen Kumar
 
-<a href="https://github.com/sudo-naveen">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+things+that+actually+work.;Backend+Development+%7C+AI+Engineering;Exploring+ML%2C+LLMs+%26+RAG;Turning+ideas+into+working+software."/>
-</a>
+### Backend Developer · Python · SQL · AI
 
-<br/>
+Building practical software at the intersection of backend engineering and AI.
 
-<a href="https://github.com/sudo-naveen?tab=followers">
-<img src="https://img.shields.io/github/followers/sudo-naveen?style=for-the-badge&color=0891b2&labelColor=0d1117&logo=github"/>
-</a>
-<a href="https://github.com/sudo-naveen?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-7c3aed?style=for-the-badge&logo=github&labelColor=0d1117"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=sudo-naveen&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
+**[GitHub](https://github.com/sudo-naveen) · [LinkedIn](https://www.linkedin.com/in/naveen-kiku/)**
 
 </div>
 
 ---
 
-## `$ whoami`
+## About
+
+I'm an engineering student interested in backend development, AI-powered applications, and understanding how software works beyond the interface.
+
+- Building backend systems and AI-driven tools.
+- Exploring machine learning, LLMs, RAG, and data workflows.
+- Learning by shipping projects, debugging them, and improving the architecture.
 
 ```python
 class Naveen:
-    role = "Backend Developer"
-    education = "Engineering Student"
-    interests = [
-        "Backend Engineering",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "LLMs & RAG Systems",
-        "Open Source"
-    ]
-    currently_learning = ["Deep Learning", "AI Engineering"]
-    mindset = "Build. Break. Understand. Improve."
+    focus = ["Backend Engineering", "AI/ML", "Data Systems"]
+    languages = ["Python", "C", "C++", "SQL"]
+    currently_exploring = ["LLMs", "RAG", "Machine Learning"]
+    motto = "Build it. Understand it. Make it better."
 ```
 
-I'm an engineering student passionate about backend engineering and AI-powered applications. I enjoy understanding how systems work under the hood, experimenting with new technologies, and building practical projects that solve actual problems.
+## Projects
 
-Currently exploring the intersection of **backend systems, machine learning, and generative AI.**
-
-## `$ ls ./projects`
-
-| Project | Description | Stack |
+| Project | What it does | Focus |
 |---|---|---|
-| [Prism](https://github.com/sudo-naveen/Prism) | Data analytics and visualization platform | Python, Node.js, React |
-| Daton | AI-powered data analyst with RAG and SQL | Python, LangChain, ChromaDB |
-| Echo | Interview preparation and Q&A platform | React, Node.js, SQLite |
-| [FishFolk](https://github.com/sudo-naveen/FishFolk) | Voice-based knowledge sharing for fishing communities | AI, Voice, Next.js |
+| [Prism](https://github.com/sudo-naveen/Prism) | Data analytics and visualization platform | Analytics · Backend |
+| [Daton](https://github.com/sudo-naveen/Daton) | AI-powered data analyst using natural-language workflows | RAG · SQL · AI |
+| Echo | Interview preparation and community Q&A platform | APIs · Full stack |
+| [FishFolk](https://github.com/sudo-naveen/FishFolk) | Voice-first knowledge sharing for fishing communities | Voice · AI · Knowledge retrieval |
 
-## `$ tech-stack`
-
-<div align="center">
+## Tech Stack
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,sql&theme=dark" />
+`🐍 Python`　`C`　`C++`　`SQL`
 
-**Backend & Frameworks**
+**Backend & APIs**
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express&theme=dark" />
+`Django`　`FastAPI`　`Node.js`　`Express`　`REST APIs`
 
-**Frontend & Database**
+**AI, Data & Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sqlite,mysql&theme=dark" />
+`Pandas`　`NumPy`　`RAG`　`LLMs`　`React`　`Next.js`
 
-**Tools & Environment**
+**Tools & Databases**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,jenkins,figma,vscode&theme=dark" />
+`Linux`　`Git`　`GitHub`　`SQLite`　`MySQL`　`Jenkins`　`Ansible`　`Figma`
 
-</div>
+## Current Learning Path
 
-## `$ skill-matrix`
+```mermaid
+flowchart LR
+    A[Python & SQL] --> B[Backend Engineering]
+    B --> C[APIs & Data Systems]
+    C --> D[AI Applications]
+    D --> E[LLMs · RAG · ML]
+    style A fill:#173B57,color:#fff,stroke:#38BDF8
+    style B fill:#174B43,color:#fff,stroke:#34D399
+    style C fill:#49336B,color:#fff,stroke:#C4B5FD
+    style D fill:#713F12,color:#fff,stroke:#FBBF24
+    style E fill:#7F1D4E,color:#fff,stroke:#F9A8D4
+```
 
-| Domain | Technologies |
+## Focus Areas
+
+| Area | Current focus |
 |---|---|
-| Backend | Django, FastAPI, Node.js, REST APIs |
-| Programming | Python, C, C++, JavaScript, SQL |
-| AI / ML | Pandas, NumPy, RAG, LLMs, ChromaDB |
-| Databases | MySQL, SQLite |
-| Frontend | React, Next.js, Tailwind CSS |
-| DevOps & Tools | Git, Linux, Jenkins, Ansible, Docker |
+| Backend | API design, Python services, databases |
+| AI / ML | RAG pipelines, LLM applications, model fundamentals |
+| Data | SQL, Pandas, NumPy, analytics workflows |
+| Engineering | Linux, Git, automation, maintainable code |
 
-## `$ github-stats`
+## GitHub Activity
 
-<div align="center">
+GitHub already displays the contribution graph and repository language breakdown on this profile. I'm keeping third-party stats cards out until their endpoints can be verified as healthy, rather than filling the page with broken images.
 
-<a href="https://github.com/sudo-naveen">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sudo-naveen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=7c3aed&text_color=c9d1d9&rank_icon=github"/>
-</a>
-<a href="https://github.com/sudo-naveen">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-naveen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9"/>
-</a>
+## Connect
 
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=sudo-naveen&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF"/>
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudo-naveen&bg_color=0d1117&color=00d9ff&line=7c3aed&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-
-</div>
-
-## `$ connect`
+- **GitHub:** [@sudo-naveen](https://github.com/sudo-naveen)
+- **LinkedIn:** [naveen-kiku](https://www.linkedin.com/in/naveen-kiku/)
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/naveen-kiku/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/sudo-naveen">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Building, learning, and breaking things until they work.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%"/>
+*Build · Learn · Iterate*
 
 </div>
-
