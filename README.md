@@ -1,18 +1,26 @@
+
 <div align="center">
 
-# Naveen Kumar
+<img src="assets/profile-header.svg" width="100%" alt="Naveen Kumar - Backend Developer, Python, SQL and AI"/>
 
-### Backend Developer · Python · SQL · AI
-
-Building practical software at the intersection of backend engineering and AI.
-
-**[GitHub](https://github.com/sudo-naveen) · [LinkedIn](https://www.linkedin.com/in/naveen-kiku/)**
+[GitHub](https://github.com/sudo-naveen) · [LinkedIn](https://www.linkedin.com/in/naveen-kiku/)
 
 </div>
 
+```bash
+$ whoami
+Naveen Kumar
+
+$ cat role.txt
+Backend Developer | Python | SQL | AI
+
+$ cat mission.txt
+Building practical software. Exploring intelligent systems.
+```
+
 ---
 
-## About
+## `01 / ABOUT`
 
 I'm an engineering student interested in backend development, AI-powered applications, and understanding how software works beyond the interface.
 
@@ -28,68 +36,71 @@ class Naveen:
     motto = "Build it. Understand it. Make it better."
 ```
 
-## Projects
+## `02 / PROJECTS`
 
 | Project | What it does | Focus |
 |---|---|---|
 | [Prism](https://github.com/sudo-naveen/Prism) | Data analytics and visualization platform | Analytics · Backend |
 | [Daton](https://github.com/sudo-naveen/Daton) | AI-powered data analyst using natural-language workflows | RAG · SQL · AI |
 | Echo | Interview preparation and community Q&A platform | APIs · Full stack |
-| [FishFolk](https://github.com/sudo-naveen/FishFolk) | Voice-first knowledge sharing for fishing communities | Voice · AI · Knowledge retrieval |
+| [FishFolk](https://github.com/sudo-naveen/FishFolk) | Voice-first knowledge sharing for fishing communities | Voice · AI · Retrieval |
 
-## Tech Stack
+## `03 / TECH STACK`
 
-**Languages**
+<div align="center">
+<img src="assets/stack-map.svg" width="100%" alt="Technology stack map showing languages, backend frameworks, AI and data tools"/>
+</div>
 
-`🐍 Python`　`C`　`C++`　`SQL`
+**Also working with:** React · Next.js · Tailwind CSS · MySQL · SQLite · Git · Linux · Jenkins · Ansible · Figma
 
-**Backend & APIs**
-
-`Django`　`FastAPI`　`Node.js`　`Express`　`REST APIs`
-
-**AI, Data & Frontend**
-
-`Pandas`　`NumPy`　`RAG`　`LLMs`　`React`　`Next.js`
-
-**Tools & Databases**
-
-`Linux`　`Git`　`GitHub`　`SQLite`　`MySQL`　`Jenkins`　`Ansible`　`Figma`
-
-## Current Learning Path
+## `04 / HOW I THINK ABOUT SYSTEMS`
 
 ```mermaid
-flowchart LR
-    A[Python & SQL] --> B[Backend Engineering]
-    B --> C[APIs & Data Systems]
-    C --> D[AI Applications]
-    D --> E[LLMs · RAG · ML]
-    style A fill:#173B57,color:#fff,stroke:#38BDF8
-    style B fill:#174B43,color:#fff,stroke:#34D399
-    style C fill:#49336B,color:#fff,stroke:#C4B5FD
-    style D fill:#713F12,color:#fff,stroke:#FBBF24
-    style E fill:#7F1D4E,color:#fff,stroke:#F9A8D4
+flowchart TD
+    I["Problem / User need"] --> API["Backend API"]
+    API --> DB[("Database")]
+    API --> AI["AI / Retrieval layer"]
+    DB --> OUT["Useful, explainable output"]
+    AI --> OUT
+
+    style I fill:#172554,color:#fff,stroke:#38bdf8
+    style API fill:#164e63,color:#fff,stroke:#22d3ee
+    style DB fill:#14532d,color:#fff,stroke:#4ade80
+    style AI fill:#4c1d95,color:#fff,stroke:#c4b5fd
+    style OUT fill:#713f12,color:#fff,stroke:#fbbf24
 ```
 
-## Focus Areas
+## `05 / CURRENT LEARNING`
 
-| Area | Current focus |
-|---|---|
-| Backend | API design, Python services, databases |
-| AI / ML | RAG pipelines, LLM applications, model fundamentals |
-| Data | SQL, Pandas, NumPy, analytics workflows |
-| Engineering | Linux, Git, automation, maintainable code |
+```text
+Python + SQL
+     |
+     v
+Backend engineering -----> API design + databases
+     |
+     v
+Data workflows ----------> Pandas + NumPy
+     |
+     v
+AI applications ---------> ML + LLMs + RAG
+```
 
-## GitHub Activity
-
-GitHub already displays the contribution graph and repository language breakdown on this profile. I'm keeping third-party stats cards out until their endpoints can be verified as healthy, rather than filling the page with broken images.
-
-## Connect
-
-- **GitHub:** [@sudo-naveen](https://github.com/sudo-naveen)
-- **LinkedIn:** [naveen-kiku](https://www.linkedin.com/in/naveen-kiku/)
+## `06 / GITHUB`
 
 <div align="center">
 
-*Build · Learn · Iterate*
+[Explore my repositories](https://github.com/sudo-naveen?tab=repositories)
 
 </div>
+
+GitHub's contribution calendar is shown natively on the profile page. Third-party stats, streak, and activity graph cards are intentionally not embedded until their endpoints can be verified with HTTP 200.
+
+## `07 / CONNECT`
+
+- GitHub: [@sudo-naveen](https://github.com/sudo-naveen)
+- LinkedIn: [naveen-kiku](https://www.linkedin.com/in/naveen-kiku/)
+
+```bash
+$ echo "Build. Learn. Iterate."
+Build. Learn. Iterate.
+```
