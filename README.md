@@ -30,7 +30,6 @@ Building practical software and intelligent applications.
 | [Echo](https://github.com/sudo-naveen/Echo) | Interview preparation platform |
 | [FishFolk](https://github.com/sudo-naveen/FishFolk) | Voice-first community knowledge platform |
 | [Aara Clothing](https://github.com/sudo-naveen/aara-clothing) | Clothing store project |
-| [Doctpro](https://github.com/sudo-naveen/Doctpro) | Job application platform |
 
 ### Tech Stack
 
