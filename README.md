@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Naveen+Kumar;Backend+Developer+%7C+Python+%7C+AI;Building+things+that+matter." alt="Typing introduction"/>
@@ -19,40 +18,3 @@ Backend systems | AI/ML | LLMs | Data Engineering
 
 $ current_focus
 Building practical software and intelligent applications.
-```
-
-### Projects
-
-| Project | Description |
-|---|---|
-| [Prism](https://github.com/sudo-naveen/Prism) | Data analytics & visualization |
-| Daton | AI-powered data analyst using RAG and SQL |
-| Echo | Interview preparation platform |
-| FishFolk | Voice-first community knowledge platform |
-
-### Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,django,fastapi,nodejs,react,nextjs,mysql,sqlite,linux,git&theme=dark" />
-
-</div>
-
-### GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sudo-naveen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=a78bfa"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-naveen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8"/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudo-naveen&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-*Build · Learn · Iterate*
-
-</div>
